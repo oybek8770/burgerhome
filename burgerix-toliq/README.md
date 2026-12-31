@@ -1,2 +1,0 @@
-# burgerix
-BurgeriX
